@@ -9,17 +9,3 @@ __pycache__/
 .DS_Store
 .idea/
 .vscode/
-
-# Local photo library (symlink to Desktop/nov-30 — keep originals off GitHub)
-data/raw
-data/raw/
-
-# Generated labeled crops (recreated by the labeling tool)
-crops/**/*.jpg
-crops/**/*.jpeg
-crops/**/*.png
-crops/**/*.webp
-
-# Local annotation progress can stay untracked if you prefer privacy;
-# comment the next line out if you want to sync labels via git.
-# annotations.json

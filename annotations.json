@@ -1,1 +1,3341 @@
-{}
+{
+  "IMG_6168 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.29394299287410924,
+        "y": 0.25463045142318985,
+        "w": 0.28978622327790976,
+        "h": 0.12733748886910062,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.2001187648456057,
+        "y": 0.45053428045257543,
+        "w": 0.656769596199525,
+        "h": 0.15048975957257343,
+        "label": "kuhli_loach"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6168_2_box1_african_dwarf_frog.jpg",
+      "crops/kuhli_loach/IMG_6168_2_box2_kuhli_loach.jpg"
+    ]
+  },
+  "IMG_6169 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.05641330166270784,
+        "y": 0.40690115489603046,
+        "w": 0.7695961995249406,
+        "h": 0.19679430097951917,
+        "label": "kuhli_loach"
+      }
+    ],
+    "crops": [
+      "crops/kuhli_loach/IMG_6169_2_box1_kuhli_loach.jpg"
+    ]
+  },
+  "IMG_6170 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.09798099762470308,
+        "y": 0.44519144875177397,
+        "w": 0.7268408551068883,
+        "h": 0.22974176313446126,
+        "label": "kuhli_loach"
+      }
+    ],
+    "crops": [
+      "crops/kuhli_loach/IMG_6170_2_box1_kuhli_loach.jpg"
+    ]
+  },
+  "IMG_6171 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3165083135391924,
+        "y": 0.47991985480698324,
+        "w": 0.5201900237529691,
+        "h": 0.23508459483526273,
+        "label": "kuhli_loach"
+      }
+    ],
+    "crops": [
+      "crops/kuhli_loach/IMG_6171_2_box1_kuhli_loach.jpg"
+    ]
+  },
+  "IMG_6172 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.1989311163895487,
+        "y": 0.382858412242424,
+        "w": 0.5700712589073633,
+        "h": 0.30186999109528057,
+        "label": "kuhli_loach"
+      }
+    ],
+    "crops": [
+      "crops/kuhli_loach/IMG_6172_2_box1_kuhli_loach.jpg"
+    ]
+  },
+  "IMG_6173 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.07660332541567696,
+        "y": 0.5386910035157989,
+        "w": 0.40380047505938244,
+        "h": 0.11843276936776492,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.3913301662707839,
+        "y": 0.40690115489603046,
+        "w": 0.2672209026128266,
+        "h": 0.1522707034728406,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6173_2_box1_female_guppy.jpg",
+      "crops/dumbo_guppy/IMG_6173_2_box2_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6174 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.27137767220902614,
+        "y": 0.4808103267571168,
+        "w": 0.3931116389548694,
+        "h": 0.1415850400712378,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.252375296912114,
+        "y": 0.6286286704792896,
+        "w": 0.21852731591448932,
+        "h": 0.11130899376669634,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6174_2_box1_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6174_2_box2_female_guppy.jpg"
+    ]
+  },
+  "IMG_6175 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.30700712589073637,
+        "y": 0.5208815645131275,
+        "w": 0.4952494061757719,
+        "h": 0.17631344612644706,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.2856294536817102,
+        "y": 0.3623775573893519,
+        "w": 0.4667458432304038,
+        "h": 0.14781834372217278,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6175_2_box1_female_guppy.jpg",
+      "crops/dumbo_guppy/IMG_6175_2_box2_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6176 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.4673396674584323,
+        "y": 0.3935440756440269,
+        "w": 0.330166270783848,
+        "h": 0.16651825467497777,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.47209026128266035,
+        "y": 0.5556099705683367,
+        "w": 0.3622327790973871,
+        "h": 0.15316117542297425,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6176_2_box1_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6176_2_box2_female_guppy.jpg"
+    ]
+  },
+  "IMG_6177 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.22862232779097388,
+        "y": 0.38552982809282477,
+        "w": 0.40736342042755336,
+        "h": 0.1967943009795191,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.18824228028503562,
+        "y": 0.5582813864187375,
+        "w": 0.5285035629453682,
+        "h": 0.14069456812110415,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.7666270783847982,
+        "y": 0.4719056072557811,
+        "w": 0.19714964370546317,
+        "h": 0.1736420302760463,
+        "label": "betta"
+      },
+      {
+        "x": 0.8224465558194775,
+        "y": 0.1183882430527535,
+        "w": 0.17220902612826605,
+        "h": 0.14158504007123776,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6177_2_box1_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6177_2_box2_female_guppy.jpg",
+      "crops/betta/IMG_6177_2_box3_betta.jpg",
+      "crops/neon_tetra/IMG_6177_2_box4_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6178 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.6846793349168646,
+        "y": 0.22613534901891558,
+        "w": 0.1448931116389549,
+        "h": 0.1727515583259127,
+        "label": "neon_tetra"
+      },
+      {
+        "x": 0.37351543942992876,
+        "y": 0.4932769340589868,
+        "w": 0.3087885985748218,
+        "h": 0.1709706144256456,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.2666270783847981,
+        "y": 0.665138020434766,
+        "w": 0.4524940617577197,
+        "h": 0.09973285841495994,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.7274346793349169,
+        "y": 0.5565004425184703,
+        "w": 0.17695961995249399,
+        "h": 0.15316117542297425,
+        "label": "betta"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6178_2_box1_neon_tetra.jpg",
+      "crops/dumbo_guppy/IMG_6178_2_box2_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6178_2_box3_female_guppy.jpg",
+      "crops/betta/IMG_6178_2_box4_betta.jpg"
+    ]
+  },
+  "IMG_6179 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.28800475059382424,
+        "y": 0.48348174260751753,
+        "w": 0.33966745843230406,
+        "h": 0.1682991985752449,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.7072446555819477,
+        "y": 0.11393588330208565,
+        "w": 0.26365795724465557,
+        "h": 0.13357079252003562,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6179_2_box1_dumbo_guppy.jpg",
+      "crops/neon_tetra/IMG_6179_2_box2_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6180 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.2666270783847981,
+        "y": 0.46211041580431184,
+        "w": 0.3610451306413302,
+        "h": 0.16651825467497777,
+        "label": "endler_guppy"
+      },
+      {
+        "x": 0.4910926365795725,
+        "y": 0.5930097924739467,
+        "w": 0.2814726840855106,
+        "h": 0.15138023152270708,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/endler_guppy/IMG_6180_2_box1_endler_guppy.jpg",
+      "crops/dumbo_guppy/IMG_6180_2_box2_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6181 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.34026128266033256,
+        "y": 0.3926536036938933,
+        "w": 0.37885985748218526,
+        "h": 0.13624220837043638,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.20605700712589073,
+        "y": 0.48882457430831894,
+        "w": 0.36223277909738716,
+        "h": 0.12822796081923427,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/male_guppy/IMG_6181_2_box1_male_guppy.jpg",
+      "crops/dumbo_guppy/IMG_6181_2_box2_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6182 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.2654394299287411,
+        "y": 0.46834371945524683,
+        "w": 0.26484560570071264,
+        "h": 0.1709706144256456,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.6739904988123515,
+        "y": 0.5146482608621925,
+        "w": 0.26247030878859856,
+        "h": 0.1077471059661621,
+        "label": "male_guppy"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6182_2_box1_dumbo_guppy.jpg",
+      "crops/male_guppy/IMG_6182_2_box2_male_guppy.jpg"
+    ]
+  },
+  "IMG_6183 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.14311163895486936,
+        "y": 0.4870436304080518,
+        "w": 0.37410926365795727,
+        "h": 0.16295636687444343,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6183_2_box1_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6184 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.45427553444180524,
+        "y": 0.3988869073448283,
+        "w": 0.333729216152019,
+        "h": 0.163846838824577,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6184_2_box1_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6185 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.46971496437054633,
+        "y": 0.41580587439736616,
+        "w": 0.20427553444180518,
+        "h": 0.11219946571682993,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6185_2_box1_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6186 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3996437054631829,
+        "y": 0.44162956095123973,
+        "w": 0.3194774346793349,
+        "h": 0.15761353517364196,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6186_2_box1_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6187 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.31294536817102137,
+        "y": 0.05694567849353712,
+        "w": 0.30641330166270786,
+        "h": 0.11576135351736419,
+        "label": "zebra_danio"
+      },
+      {
+        "x": 0.37707838479809974,
+        "y": 0.5066340133109903,
+        "w": 0.29453681710213775,
+        "h": 0.14870881567230632,
+        "label": "neon_tetra"
+      },
+      {
+        "x": 0.7131828978622328,
+        "y": 0.5119768450117917,
+        "w": 0.12114014251781469,
+        "h": 0.07569011576135354,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/zebra_danio/IMG_6187_2_box1_zebra_danio.jpg",
+      "crops/neon_tetra/IMG_6187_2_box2_neon_tetra.jpg",
+      "crops/female_guppy/IMG_6187_2_box3_female_guppy.jpg"
+    ]
+  },
+  "IMG_6188 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3652019002375297,
+        "y": 0.6072573436760839,
+        "w": 0.5261282660332542,
+        "h": 0.08726625111308994,
+        "label": "kuhli_loach"
+      },
+      {
+        "x": 0.5184085510688836,
+        "y": 0.3347729269352112,
+        "w": 0.09619952494061756,
+        "h": 0.056099732858414963,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.3141330166270784,
+        "y": 0.33655387083547833,
+        "w": 0.10332541567695963,
+        "h": 0.09528049866429211,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/kuhli_loach/IMG_6188_2_box1_kuhli_loach.jpg",
+      "crops/female_guppy/IMG_6188_2_box2_female_guppy.jpg",
+      "crops/neon_tetra/IMG_6188_2_box3_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6189 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.22980997624703087,
+        "y": 0.27243989042586125,
+        "w": 0.5534441805225654,
+        "h": 0.5485307212822796,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6189_2_box1_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6190 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3248218527315915,
+        "y": 0.44697239265204114,
+        "w": 0.24940617577197144,
+        "h": 0.13891362422083708,
+        "label": "neon_tetra"
+      },
+      {
+        "x": 0.7108076009501187,
+        "y": 0.6642475484846324,
+        "w": 0.11876484560570078,
+        "h": 0.11487088156723058,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.5100950118764845,
+        "y": 0.665138020434766,
+        "w": 0.20902612826603328,
+        "h": 0.24933214603739984,
+        "label": "betta"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6190_2_box1_neon_tetra.jpg",
+      "crops/female_guppy/IMG_6190_2_box2_female_guppy.jpg",
+      "crops/betta/IMG_6190_2_box3_betta.jpg"
+    ]
+  },
+  "IMG_6191 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3473871733966746,
+        "y": 0.5182101486627267,
+        "w": 0.38479809976247037,
+        "h": 0.1861086375779163,
+        "label": "betta"
+      },
+      {
+        "x": 0.5635391923990499,
+        "y": 0.3926536036938933,
+        "w": 0.2220902612826603,
+        "h": 0.1166518254674978,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.6431116389548693,
+        "y": 0.7960373971044009,
+        "w": 0.3562945368171022,
+        "h": 0.15761353517364196,
+        "label": "kuhli_loach"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6191_2_box1_betta.jpg",
+      "crops/female_guppy/IMG_6191_2_box2_female_guppy.jpg",
+      "crops/kuhli_loach/IMG_6191_2_box3_kuhli_loach.jpg"
+    ]
+  },
+  "IMG_6192 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.577790973871734,
+        "y": 0.7176758654926466,
+        "w": 0.4216152019002376,
+        "h": 0.14603739982190567,
+        "label": "kuhli_loach"
+      },
+      {
+        "x": 0.3331353919239905,
+        "y": 0.4086820987962976,
+        "w": 0.31353919239904987,
+        "h": 0.23063223508459485,
+        "label": "betta"
+      },
+      {
+        "x": 0.46258907363420426,
+        "y": 0.27600177822639554,
+        "w": 0.31235154394299286,
+        "h": 0.1558325912733749,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/kuhli_loach/IMG_6192_2_box1_kuhli_loach.jpg",
+      "crops/betta/IMG_6192_2_box2_betta.jpg",
+      "crops/female_guppy/IMG_6192_2_box3_female_guppy.jpg"
+    ]
+  },
+  "IMG_6193 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.415083135391924,
+        "y": 0.26353517092452555,
+        "w": 0.38242280285035635,
+        "h": 0.13357079252003562,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.20486935866983372,
+        "y": 0.41224398659683187,
+        "w": 0.4358669833729216,
+        "h": 0.201246660730187,
+        "label": "betta"
+      },
+      {
+        "x": 0.45902612826603323,
+        "y": 0.6571237728835638,
+        "w": 0.502375296912114,
+        "h": 0.14603739982190567,
+        "label": "kuhli_loach"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6193_2_box1_female_guppy.jpg",
+      "crops/betta/IMG_6193_2_box2_betta.jpg",
+      "crops/kuhli_loach/IMG_6193_2_box3_kuhli_loach.jpg"
+    ]
+  },
+  "IMG_6194 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.41033254156769594,
+        "y": 0.5413624193661997,
+        "w": 0.4572446555819477,
+        "h": 0.2324131789848619,
+        "label": "betta"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6194_2_box1_betta.jpg"
+    ]
+  },
+  "IMG_6195 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.34026128266033256,
+        "y": 0.42827248169923615,
+        "w": 0.339667458432304,
+        "h": 0.18076580587711488,
+        "label": "betta"
+      },
+      {
+        "x": 0.754750593824228,
+        "y": 0.7247996410937152,
+        "w": 0.13895486935866985,
+        "h": 0.10952804986642928,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6195_2_box1_betta.jpg",
+      "crops/female_guppy/IMG_6195_2_box2_female_guppy.jpg"
+    ]
+  },
+  "IMG_6196 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.2001187648456057,
+        "y": 0.43717720120057185,
+        "w": 0.23040380047505937,
+        "h": 0.1282279608192342,
+        "label": "betta"
+      },
+      {
+        "x": 0.6573634204275535,
+        "y": 0.3463490622869476,
+        "w": 0.13895486935866985,
+        "h": 0.11754229741763134,
+        "label": "zebra_danio"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6196_2_box1_betta.jpg",
+      "crops/zebra_danio/IMG_6196_2_box2_zebra_danio.jpg"
+    ]
+  },
+  "IMG_6197 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.44477434679334915,
+        "y": 0.32764915133414263,
+        "w": 0.11876484560570078,
+        "h": 0.09439002671415853,
+        "label": "zebra_danio"
+      },
+      {
+        "x": 0.5766033254156769,
+        "y": 0.7345948325451845,
+        "w": 0.20427553444180524,
+        "h": 0.08637577916295636,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.14548693586698339,
+        "y": 0.44162956095123973,
+        "w": 0.14964370546318287,
+        "h": 0.13980409617097056,
+        "label": "betta"
+      }
+    ],
+    "crops": [
+      "crops/zebra_danio/IMG_6197_2_box1_zebra_danio.jpg",
+      "crops/female_guppy/IMG_6197_2_box2_female_guppy.jpg",
+      "crops/betta/IMG_6197_2_box3_betta.jpg"
+    ]
+  },
+  "IMG_6198 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.42814726840855105,
+        "y": 0.47724843895658253,
+        "w": 0.3610451306413302,
+        "h": 0.13446126447016915,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6198_2_box1_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6199 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.40558194774346795,
+        "y": 0.45943899995391113,
+        "w": 0.3040380047505938,
+        "h": 0.1371326803205699,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6199_2_box1_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6200 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.5207838479809976,
+        "y": 0.5529385547179361,
+        "w": 0.2327790973871734,
+        "h": 0.19056099732858411,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.2749406175771972,
+        "y": 0.5449243071667339,
+        "w": 0.2066508313539192,
+        "h": 0.2217275155832591,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.583729216152019,
+        "y": 0.47101513530564754,
+        "w": 0.2577197149643705,
+        "h": 0.04719501335707921,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.35688836104513066,
+        "y": 0.27065894652559414,
+        "w": 0.3242280285035629,
+        "h": 0.23330365093499555,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6200_2_box1_female_guppy.jpg",
+      "crops/female_guppy/IMG_6200_2_box2_female_guppy.jpg",
+      "crops/female_guppy/IMG_6200_2_box3_female_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6200_2_box4_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6201 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3485748218527316,
+        "y": 0.26976847457546055,
+        "w": 0.3254156769596199,
+        "h": 0.18967052537845058,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.25,
+        "y": 0.47902938285684965,
+        "w": 0.31828978622327786,
+        "h": 0.10240427426536064,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.26187648456057006,
+        "y": 0.5262243962139289,
+        "w": 0.20665083135391926,
+        "h": 0.13980409617097067,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.7096199524940617,
+        "y": 0.4630008877544454,
+        "w": 0.2897862232779098,
+        "h": 0.12110418521816563,
+        "label": "betta"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6201_2_box1_female_guppy.jpg",
+      "crops/female_guppy/IMG_6201_2_box2_female_guppy.jpg",
+      "crops/female_guppy/IMG_6201_2_box3_female_guppy.jpg",
+      "crops/betta/IMG_6201_2_box4_betta.jpg"
+    ]
+  },
+  "IMG_6202 2.jpeg": {
+    "status": "no_fish",
+    "boxes": [],
+    "crops": []
+  },
+  "IMG_6203 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.2321852731591449,
+        "y": 0.407791626846164,
+        "w": 0.5059382422802849,
+        "h": 0.21371326803205704,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6203_2_box1_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6204 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.30463182897862234,
+        "y": 0.43183436949977044,
+        "w": 0.4845605700712589,
+        "h": 0.19679430097951917,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6204_2_box1_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6205 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.40914489311163893,
+        "y": 0.43717720120057185,
+        "w": 0.20546318289786225,
+        "h": 0.14781834372217278,
+        "label": "golden_tetra"
+      }
+    ],
+    "crops": [
+      "crops/golden_tetra/IMG_6205_2_box1_golden_tetra.jpg"
+    ]
+  },
+  "IMG_6206 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.41270783847980996,
+        "y": 0.46389135970457895,
+        "w": 0.18289786223277915,
+        "h": 0.14603739982190567,
+        "label": "golden_tetra"
+      }
+    ],
+    "crops": [
+      "crops/golden_tetra/IMG_6206_2_box1_golden_tetra.jpg"
+    ]
+  },
+  "IMG_6207 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.2690023752969121,
+        "y": 0.3730632207909548,
+        "w": 0.6045130641330165,
+        "h": 0.20747996438112193,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6207_2_box1_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6208 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3081947743467934,
+        "y": 0.40957257074643116,
+        "w": 0.5380047505938241,
+        "h": 0.22974176313446126,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6208_2_box1_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6216 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.5275645498953245,
+        "y": 0.2492558111146439,
+        "w": 0.21144452198185626,
+        "h": 0.3023255813953488,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.4647592463363573,
+        "y": 0.3506511599518532,
+        "w": 0.08304256803907889,
+        "h": 0.22511627906976744,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6216_2_box1_african_dwarf_frog.jpg",
+      "crops/dumbo_guppy/IMG_6216_2_box2_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6217 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.44731332868108864,
+        "y": 0.31716278785882995,
+        "w": 0.10327983251919048,
+        "h": 0.31720930232558137,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.5170969993021632,
+        "y": 0.331116276230923,
+        "w": 0.29099790648988144,
+        "h": 0.43255813953488365,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6217_2_box1_dumbo_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6217_2_box2_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6218 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.5101186322400558,
+        "y": 0.28274418320766714,
+        "w": 0.26308443824145156,
+        "h": 0.41674418604651164,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.38520586182833216,
+        "y": 0.3041395320448764,
+        "w": 0.1451500348918353,
+        "h": 0.2632558139534884,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6218_2_box1_african_dwarf_frog.jpg",
+      "crops/dumbo_guppy/IMG_6218_2_box2_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6219 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.4424284717376134,
+        "y": 0.4520465087890625,
+        "w": 0.25331472435450103,
+        "h": 0.13209302325581396,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.44801116538729935,
+        "y": 0.5757674390216206,
+        "w": 0.31472435450104674,
+        "h": 0.3841860465116279,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.2288904396371249,
+        "y": 0.5078604622774346,
+        "w": 0.3084438241451501,
+        "h": 0.19255813953488365,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6219_2_box1_dumbo_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6219_2_box2_african_dwarf_frog.jpg",
+      "crops/female_guppy/IMG_6219_2_box3_female_guppy.jpg"
+    ]
+  },
+  "IMG_6220 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3286810886252617,
+        "y": 0.29111627623092295,
+        "w": 0.3126308443824145,
+        "h": 0.2613953488372093,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6220_2_box1_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6221 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.11104513064133016,
+        "y": 0.3481300061872148,
+        "w": 0.6413301662707839,
+        "h": 0.4185218165627782,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6221_2_box1_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6222 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.22505938242280285,
+        "y": 0.357925197638684,
+        "w": 0.5261282660332541,
+        "h": 0.3063223508459484,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6222_2_box1_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6223 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.14192399049881235,
+        "y": 0.3988869073448283,
+        "w": 0.4762470308788599,
+        "h": 0.23241317898486197,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.6193586698337292,
+        "y": 0.26264469897439197,
+        "w": 0.3004750593824228,
+        "h": 0.14247551202137132,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6223_2_box1_african_dwarf_frog.jpg",
+      "crops/neon_tetra/IMG_6223_2_box2_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6224 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.004156769596199525,
+        "y": 0.41669634634749975,
+        "w": 0.41092636579572445,
+        "h": 0.1745325022261799,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.5017814726840855,
+        "y": 0.3481300061872148,
+        "w": 0.27315914489311166,
+        "h": 0.20747996438112193,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.7951306413301663,
+        "y": 0.3205253757330741,
+        "w": 0.20308788598574823,
+        "h": 0.19768477292965264,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6224_2_box1_female_guppy.jpg",
+      "crops/dumbo_guppy/IMG_6224_2_box2_dumbo_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6224_2_box3_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6225 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.582541567695962,
+        "y": 0.3623775573893519,
+        "w": 0.27197149643705465,
+        "h": 0.2003561887800534,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.17755344418052257,
+        "y": 0.29648263307946765,
+        "w": 0.4560570071258907,
+        "h": 0.1504897595725735,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.8295724465558195,
+        "y": 0.3561442537384169,
+        "w": 0.16983372921615203,
+        "h": 0.19679430097951917,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6225_2_box1_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6225_2_box2_female_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6225_2_box3_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6226 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.19536817102137768,
+        "y": 0.3659394451898862,
+        "w": 0.35273159144893107,
+        "h": 0.18699910952804988,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.6252969121140143,
+        "y": 0.34545859033681403,
+        "w": 0.1900237529691211,
+        "h": 0.20480854853072128,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6226_2_box1_african_dwarf_frog.jpg",
+      "crops/dumbo_guppy/IMG_6226_2_box2_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6227 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.6739386792452831,
+        "y": 0.2636725636710108,
+        "w": 0.2382075471698113,
+        "h": 0.16371681415929207,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.3626179245283019,
+        "y": 0.2052654840249931,
+        "w": 0.15919811320754718,
+        "h": 0.215929203539823,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.4498820754716981,
+        "y": 0.5964159265028692,
+        "w": 0.3915094339622641,
+        "h": 0.15132743362831858,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6227_2_box1_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6227_2_box2_female_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6227_2_box3_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6228 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3590801886792453,
+        "y": 0.3973008822550816,
+        "w": 0.3408018867924528,
+        "h": 0.24955752212389376,
+        "label": "betta"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6228_2_box1_betta.jpg"
+    ]
+  },
+  "IMG_6229 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.24941037735849056,
+        "y": 0.39641592650286916,
+        "w": 0.4422169811320754,
+        "h": 0.1716814159292036,
+        "label": "platy"
+      },
+      {
+        "x": 0.3449292452830189,
+        "y": 0.6521681388922497,
+        "w": 0.48113207547169806,
+        "h": 0.18495575221238947,
+        "label": "golden_tetra"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6229_2_box1_platy.jpg",
+      "crops/golden_tetra/IMG_6229_2_box2_golden_tetra.jpg"
+    ]
+  },
+  "IMG_6230 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.49233490566037735,
+        "y": 0.4689822981842851,
+        "w": 0.24174528301886794,
+        "h": 0.1433628318584071,
+        "label": "golden_tetra"
+      },
+      {
+        "x": 0.32252358490566035,
+        "y": 0.4026106167683559,
+        "w": 0.33018867924528306,
+        "h": 0.1283185840707965,
+        "label": "platy"
+      }
+    ],
+    "crops": [
+      "crops/golden_tetra/IMG_6230_2_box1_golden_tetra.jpg",
+      "crops/platy/IMG_6230_2_box2_platy.jpg"
+    ]
+  },
+  "IMG_6231 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3543632075471698,
+        "y": 0.4203097318126037,
+        "w": 0.2747641509433962,
+        "h": 0.13185840707964597,
+        "label": "platy"
+      },
+      {
+        "x": 0.5005896226415094,
+        "y": 0.40349557252056834,
+        "w": 0.2783018867924528,
+        "h": 0.11858407079646016,
+        "label": "golden_tetra"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6231_2_box1_platy.jpg",
+      "crops/golden_tetra/IMG_6231_2_box2_golden_tetra.jpg"
+    ]
+  },
+  "IMG_6232 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.6892688679245284,
+        "y": 0.4636725636710108,
+        "w": 0.23349056603773577,
+        "h": 0.12654867256637164,
+        "label": "golden_tetra"
+      },
+      {
+        "x": 0.4215801886792453,
+        "y": 0.4911061919895949,
+        "w": 0.34551886792452824,
+        "h": 0.14690265486725657,
+        "label": "platy"
+      }
+    ],
+    "crops": [
+      "crops/golden_tetra/IMG_6232_2_box1_golden_tetra.jpg",
+      "crops/platy/IMG_6232_2_box2_platy.jpg"
+    ]
+  },
+  "IMG_6233 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.41214622641509435,
+        "y": 0.3796017672108338,
+        "w": 0.3018867924528301,
+        "h": 0.23539823008849564,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.42629716981132076,
+        "y": 0.8893362804851701,
+        "w": 0.22759433962264147,
+        "h": 0.07787610619469021,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.21639150943396226,
+        "y": 0.5813716787152585,
+        "w": 0.1627358490566038,
+        "h": 0.07699115044247795,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6233_2_box1_african_dwarf_frog.jpg",
+      "crops/dumbo_guppy/IMG_6233_2_box2_dumbo_guppy.jpg",
+      "crops/neon_tetra/IMG_6233_2_box3_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6234 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.5430424528301887,
+        "y": 0.3804867229630462,
+        "w": 0.3514150943396226,
+        "h": 0.16371681415929207,
+        "label": "betta"
+      },
+      {
+        "x": 0.2116745283018868,
+        "y": 0.5326991123435771,
+        "w": 0.4964622641509434,
+        "h": 0.07699115044247784,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6234_2_box1_betta.jpg",
+      "crops/african_dwarf_frog/IMG_6234_2_box2_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6235 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.38266509433962265,
+        "y": 0.5132300857949046,
+        "w": 0.5117924528301887,
+        "h": 0.20265486725663717,
+        "label": "platy"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6235_2_box1_platy.jpg"
+    ]
+  },
+  "IMG_6236 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.5949292452830188,
+        "y": 0.5265044220780905,
+        "w": 0.2936320754716981,
+        "h": 0.14513274336283188,
+        "label": "golden_tetra"
+      }
+    ],
+    "crops": [
+      "crops/golden_tetra/IMG_6236_2_box1_golden_tetra.jpg"
+    ]
+  },
+  "IMG_6237 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3732311320754717,
+        "y": 0.49995574951171873,
+        "w": 0.29245283018867924,
+        "h": 0.0902654867256637,
+        "label": "golden_tetra"
+      }
+    ],
+    "crops": [
+      "crops/golden_tetra/IMG_6237_2_box1_golden_tetra.jpg"
+    ]
+  },
+  "IMG_6238 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.4840801886792453,
+        "y": 0.5017256610161436,
+        "w": 0.3089622641509434,
+        "h": 0.08495575221238938,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.7010613207547169,
+        "y": 0.39818583800729396,
+        "w": 0.29834905660377364,
+        "h": 0.13893805309734514,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.06662735849056604,
+        "y": 0.41057521853826745,
+        "w": 0.24646226415094336,
+        "h": 0.10442477876106188,
+        "label": "betta"
+      },
+      {
+        "x": 0.10672169811320754,
+        "y": 0.5149999972993293,
+        "w": 0.2606132075471698,
+        "h": 0.06991150442477878,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6238_2_box1_female_guppy.jpg",
+      "crops/dumbo_guppy/IMG_6238_2_box2_dumbo_guppy.jpg",
+      "crops/betta/IMG_6238_2_box3_betta.jpg",
+      "crops/african_dwarf_frog/IMG_6238_2_box4_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6239 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.19752358490566038,
+        "y": 0.4388938026090639,
+        "w": 0.34905660377358494,
+        "h": 0.14159292035398224,
+        "label": "neon_tetra"
+      },
+      {
+        "x": 0.4392688679245283,
+        "y": 0.39818583800729396,
+        "w": 0.35966981132075476,
+        "h": 0.060176991150442505,
+        "label": "kuhli_loach"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6239_2_box1_neon_tetra.jpg",
+      "crops/kuhli_loach/IMG_6239_2_box2_kuhli_loach.jpg"
+    ]
+  },
+  "IMG_6240 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.22346698113207547,
+        "y": 0.33535397960021435,
+        "w": 0.2617924528301887,
+        "h": 0.27168141592920353,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.6385613207547169,
+        "y": 0.3388938026090639,
+        "w": 0.2688679245283019,
+        "h": 0.12566371681415928,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6240_2_box1_african_dwarf_frog.jpg",
+      "crops/african_dwarf_frog/IMG_6240_2_box2_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6241 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3272405660377358,
+        "y": 0.4911061919895949,
+        "w": 0.33608490566037735,
+        "h": 0.23274336283185842,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.0005896226415094339,
+        "y": 0.550398227387825,
+        "w": 0.17570754716981132,
+        "h": 0.13716814159292035,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.18808962264150944,
+        "y": 0.31499999729932937,
+        "w": 0.15801886792452832,
+        "h": 0.14601769911504425,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.35200471698113206,
+        "y": 0.445973448626763,
+        "w": 0.10141509433962265,
+        "h": 0.09557522123893802,
+        "label": "male_guppy"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6241_2_box1_dumbo_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6241_2_box2_african_dwarf_frog.jpg",
+      "crops/female_guppy/IMG_6241_2_box3_female_guppy.jpg",
+      "crops/male_guppy/IMG_6241_2_box4_male_guppy.jpg"
+    ]
+  },
+  "IMG_6242 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.30247641509433965,
+        "y": 0.5017256610161436,
+        "w": 0.19221698113207547,
+        "h": 0.08230088495575216,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.10436320754716981,
+        "y": 0.44951327163561255,
+        "w": 0.2712264150943396,
+        "h": 0.07433628318584068,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.16214622641509435,
+        "y": 0.5557079619010993,
+        "w": 0.28773584905660377,
+        "h": 0.14070796460176993,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.8531839622641509,
+        "y": 0.5424336256179134,
+        "w": 0.14622641509433965,
+        "h": 0.13097345132743365,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/male_guppy/IMG_6242_2_box1_male_guppy.jpg",
+      "crops/female_guppy/IMG_6242_2_box2_female_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6242_2_box3_african_dwarf_frog.jpg",
+      "crops/dumbo_guppy/IMG_6242_2_box4_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6243 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.17747641509433962,
+        "y": 0.5840265459718957,
+        "w": 0.2818396226415094,
+        "h": 0.10442477876106193,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.5512971698113207,
+        "y": 0.6583628291577365,
+        "w": 0.21933962264150952,
+        "h": 0.14601769911504425,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.39917452830188677,
+        "y": 0.41499999729932935,
+        "w": 0.16037735849056606,
+        "h": 0.12389380530973448,
+        "label": "endler_guppy"
+      },
+      {
+        "x": 0.001768867924528302,
+        "y": 0.5601327406621612,
+        "w": 0.10141509433962263,
+        "h": 0.04690265486725664,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.05011792452830189,
+        "y": 0.6654424751754355,
+        "w": 0.3466981132075472,
+        "h": 0.11592920353982306,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6243_2_box1_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6243_2_box2_female_guppy.jpg",
+      "crops/endler_guppy/IMG_6243_2_box3_endler_guppy.jpg",
+      "crops/male_guppy/IMG_6243_2_box4_male_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6243_2_box5_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6244 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.27653301886792453,
+        "y": 0.4610176964143736,
+        "w": 0.29716981132075476,
+        "h": 0.14336283185840704,
+        "label": "zebra_danio"
+      },
+      {
+        "x": 0.3001179245283019,
+        "y": 0.7964159265028692,
+        "w": 0.2181603773584906,
+        "h": 0.05044247787610623,
+        "label": "kuhli_loach"
+      }
+    ],
+    "crops": [
+      "crops/zebra_danio/IMG_6244_2_box1_zebra_danio.jpg",
+      "crops/kuhli_loach/IMG_6244_2_box2_kuhli_loach.jpg"
+    ]
+  },
+  "IMG_6245 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.33431603773584906,
+        "y": 0.4503982273878249,
+        "w": 0.36556603773584906,
+        "h": 0.10000000000000003,
+        "label": "zebra_danio"
+      },
+      {
+        "x": 0.8543632075471698,
+        "y": 0.49199114774180724,
+        "w": 0.14504716981132082,
+        "h": 0.0646017699115044,
+        "label": "golden_tetra"
+      }
+    ],
+    "crops": [
+      "crops/zebra_danio/IMG_6245_2_box1_zebra_danio.jpg",
+      "crops/golden_tetra/IMG_6245_2_box2_golden_tetra.jpg"
+    ]
+  },
+  "IMG_6246 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.22110849056603774,
+        "y": 0.49553097075065683,
+        "w": 0.29127358490566035,
+        "h": 0.09999999999999992,
+        "label": "zebra_danio"
+      },
+      {
+        "x": 0.15153301886792453,
+        "y": 0.3495132716356126,
+        "w": 0.1367924528301887,
+        "h": 0.11061946902654868,
+        "label": "platy"
+      },
+      {
+        "x": 0.35672169811320753,
+        "y": 0.7627876079187984,
+        "w": 0.1485849056603774,
+        "h": 0.09646017699115039,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.4569575471698113,
+        "y": 0.8415486698657011,
+        "w": 0.16273584905660377,
+        "h": 0.05486725663716807,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.44870283018867924,
+        "y": 0.8849115017241082,
+        "w": 0.07547169811320759,
+        "h": 0.08495575221238938,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/zebra_danio/IMG_6246_2_box1_zebra_danio.jpg",
+      "crops/platy/IMG_6246_2_box2_platy.jpg",
+      "crops/dumbo_guppy/IMG_6246_2_box3_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6246_2_box4_female_guppy.jpg",
+      "crops/female_guppy/IMG_6246_2_box5_female_guppy.jpg"
+    ]
+  },
+  "IMG_6247 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.49587264150943394,
+        "y": 0.4654424751754356,
+        "w": 0.16391509433962265,
+        "h": 0.09646017699115039,
+        "label": "platy"
+      },
+      {
+        "x": 0.5300707547169812,
+        "y": 0.7857964574763205,
+        "w": 0.1639150943396226,
+        "h": 0.10442477876106193,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.7482311320754716,
+        "y": 0.9406637141134887,
+        "w": 0.20165094339622647,
+        "h": 0.059292035398230025,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.15860849056603774,
+        "y": 0.8645575194232231,
+        "w": 0.20047169811320756,
+        "h": 0.04690265486725664,
+        "label": "kuhli_loach"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6247_2_box1_platy.jpg",
+      "crops/dumbo_guppy/IMG_6247_2_box2_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6247_2_box3_female_guppy.jpg",
+      "crops/kuhli_loach/IMG_6247_2_box4_kuhli_loach.jpg"
+    ]
+  },
+  "IMG_6248 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.1786556603773585,
+        "y": 0.3565929176533117,
+        "w": 0.21462264150943397,
+        "h": 0.12300884955752212,
+        "label": "platy"
+      },
+      {
+        "x": 0.20695754716981132,
+        "y": 0.7450884928745506,
+        "w": 0.1332547169811321,
+        "h": 0.18584070796460184,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6248_2_box1_platy.jpg",
+      "crops/dumbo_guppy/IMG_6248_2_box2_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6249 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.326061320754717,
+        "y": 0.45836282915773646,
+        "w": 0.25825471698113206,
+        "h": 0.10353982300884951,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.1715801886792453,
+        "y": 0.4539380503966745,
+        "w": 0.1096698113207547,
+        "h": 0.09911504424778755,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.326061320754717,
+        "y": 0.6008407052639312,
+        "w": 0.5424528301886793,
+        "h": 0.19026548672566368,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6249_2_box1_female_guppy.jpg",
+      "crops/male_guppy/IMG_6249_2_box2_male_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6249_2_box3_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6250 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.28832547169811323,
+        "y": 0.5114601742904799,
+        "w": 0.33608490566037735,
+        "h": 0.15840707964601763,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.7918632075471698,
+        "y": 0.0707522096887099,
+        "w": 0.20754716981132082,
+        "h": 0.14601769911504425,
+        "label": "platy"
+      },
+      {
+        "x": 0.5076650943396226,
+        "y": 0.9132300857949046,
+        "w": 0.23584905660377364,
+        "h": 0.08495575221238938,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.3626179245283019,
+        "y": 0.8574778734055241,
+        "w": 0.12382075471698112,
+        "h": 0.1415929203539823,
+        "label": "male_guppy"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6250_2_box1_dumbo_guppy.jpg",
+      "crops/platy/IMG_6250_2_box2_platy.jpg",
+      "crops/female_guppy/IMG_6250_2_box3_female_guppy.jpg",
+      "crops/male_guppy/IMG_6250_2_box4_male_guppy.jpg"
+    ]
+  },
+  "IMG_6251 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.42983490566037735,
+        "y": 0.3680973424320727,
+        "w": 0.23820754716981135,
+        "h": 0.11504424778761063,
+        "label": "platy"
+      },
+      {
+        "x": 0.11497641509433962,
+        "y": 0.5857964574763205,
+        "w": 0.12971698113207547,
+        "h": 0.17610619469026556,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6251_2_box1_platy.jpg",
+      "crops/dumbo_guppy/IMG_6251_2_box2_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6252 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.2647405660377358,
+        "y": 0.32473451057366565,
+        "w": 0.19811320754716982,
+        "h": 0.40884955752212393,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.5807783018867925,
+        "y": 0.2627876079187984,
+        "w": 0.22523584905660377,
+        "h": 0.1380530973451327,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6252_2_box1_african_dwarf_frog.jpg",
+      "crops/african_dwarf_frog/IMG_6252_2_box2_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6253 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.5218160377358491,
+        "y": 0.45128318314003735,
+        "w": 0.1285377358490566,
+        "h": 0.15575221238938053,
+        "label": "platy"
+      },
+      {
+        "x": 0.5961084905660378,
+        "y": 0.38225663446747093,
+        "w": 0.13089622641509435,
+        "h": 0.09557522123893808,
+        "label": "betta"
+      },
+      {
+        "x": 0.2529481132075472,
+        "y": 0.4318141565913648,
+        "w": 0.142688679245283,
+        "h": 0.0814159292035398,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6253_2_box1_platy.jpg",
+      "crops/betta/IMG_6253_2_box2_betta.jpg",
+      "crops/dumbo_guppy/IMG_6253_2_box3_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6254 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.5866745283018868,
+        "y": 0.4707522096887099,
+        "w": 0.08018867924528295,
+        "h": 0.0513274336283186,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.38266509433962265,
+        "y": 0.5176548645559665,
+        "w": 0.11084905660377359,
+        "h": 0.07787610619469021,
+        "label": "platy"
+      },
+      {
+        "x": 0.25648584905660377,
+        "y": 0.5070353955294179,
+        "w": 0.10023584905660377,
+        "h": 0.07433628318584062,
+        "label": "betta"
+      },
+      {
+        "x": 0.3873820754716981,
+        "y": 0.6061504397772055,
+        "w": 0.0919811320754717,
+        "h": 0.02654867256637161,
+        "label": "neon_tetra"
+      },
+      {
+        "x": 0.2670990566037736,
+        "y": 0.7512831831400373,
+        "w": 0.1285377358490566,
+        "h": 0.053097345132743445,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.4876179245283019,
+        "y": 0.445973448626763,
+        "w": 0.10849056603773588,
+        "h": 0.04424778761061943,
+        "label": "endler_guppy"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6254_2_box1_dumbo_guppy.jpg",
+      "crops/platy/IMG_6254_2_box2_platy.jpg",
+      "crops/betta/IMG_6254_2_box3_betta.jpg",
+      "crops/neon_tetra/IMG_6254_2_box4_neon_tetra.jpg",
+      "crops/female_guppy/IMG_6254_2_box5_female_guppy.jpg",
+      "crops/endler_guppy/IMG_6254_2_box6_endler_guppy.jpg"
+    ]
+  },
+  "IMG_6255 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.24587264150943397,
+        "y": 0.5610176964143736,
+        "w": 0.1497641509433962,
+        "h": 0.1265486725663717,
+        "label": "betta"
+      },
+      {
+        "x": 0.48172169811320753,
+        "y": 0.6052654840249931,
+        "w": 0.11792452830188682,
+        "h": 0.1353982300884955,
+        "label": "platy"
+      },
+      {
+        "x": 0.5088443396226415,
+        "y": 0.5008407052639311,
+        "w": 0.14740566037735847,
+        "h": 0.038053097345132736,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.5902122641509434,
+        "y": 0.46632743092764795,
+        "w": 0.10023584905660377,
+        "h": 0.04867256637168138,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.2529481132075472,
+        "y": 0.7857964574763205,
+        "w": 0.14976415094339623,
+        "h": 0.0513274336283186,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.42865566037735847,
+        "y": 0.5468584043789754,
+        "w": 0.1757075471698113,
+        "h": 0.036283185840708,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6255_2_box1_betta.jpg",
+      "crops/platy/IMG_6255_2_box2_platy.jpg",
+      "crops/dumbo_guppy/IMG_6255_2_box3_dumbo_guppy.jpg",
+      "crops/male_guppy/IMG_6255_2_box4_male_guppy.jpg",
+      "crops/female_guppy/IMG_6255_2_box5_female_guppy.jpg",
+      "crops/female_guppy/IMG_6255_2_box6_female_guppy.jpg"
+    ]
+  },
+  "IMG_6256 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.27889150943396224,
+        "y": 0.4203097318126037,
+        "w": 0.23702830188679247,
+        "h": 0.09115044247787613,
+        "label": "platy"
+      },
+      {
+        "x": 0.28950471698113206,
+        "y": 0.17783185570640903,
+        "w": 0.23349056603773582,
+        "h": 0.10442477876106193,
+        "label": "platy"
+      },
+      {
+        "x": 0.35672169811320753,
+        "y": 0.3627876079187984,
+        "w": 0.12264150943396229,
+        "h": 0.05575221238938055,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.1704009433962264,
+        "y": 0.29730088225508156,
+        "w": 0.169811320754717,
+        "h": 0.09557522123893808,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.16096698113207547,
+        "y": 0.3698672539364975,
+        "w": 0.1733490566037736,
+        "h": 0.07610619469026553,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6256_2_box1_platy.jpg",
+      "crops/platy/IMG_6256_2_box2_platy.jpg",
+      "crops/female_guppy/IMG_6256_2_box3_female_guppy.jpg",
+      "crops/female_guppy/IMG_6256_2_box4_female_guppy.jpg",
+      "crops/female_guppy/IMG_6256_2_box5_female_guppy.jpg"
+    ]
+  },
+  "IMG_6257 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.5359669811320755,
+        "y": 0.35039822738782495,
+        "w": 0.17452830188679236,
+        "h": 0.08053097345132743,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.5265330188679245,
+        "y": 0.43092920083915237,
+        "w": 0.16627358490566047,
+        "h": 0.06460176991150446,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.7977594339622641,
+        "y": 0.461902652166586,
+        "w": 0.08726415094339623,
+        "h": 0.04690265486725664,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.17275943396226415,
+        "y": 0.22738937783030283,
+        "w": 0.14622641509433962,
+        "h": 0.10707964601769909,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.1963443396226415,
+        "y": 0.36721238667986034,
+        "w": 0.12735849056603774,
+        "h": 0.0920353982300885,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.11615566037735849,
+        "y": 0.5371238911046391,
+        "w": 0.3867924528301887,
+        "h": 0.12212389380530975,
+        "label": "zebra_danio"
+      },
+      {
+        "x": 0.6515330188679245,
+        "y": 0.4362389353524267,
+        "w": 0.16155660377358494,
+        "h": 0.09292035398230086,
+        "label": "platy"
+      },
+      {
+        "x": 0.6279481132075472,
+        "y": 0.23446902384800195,
+        "w": 0.20990566037735847,
+        "h": 0.10707964601769909,
+        "label": "platy"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6257_2_box1_female_guppy.jpg",
+      "crops/female_guppy/IMG_6257_2_box2_female_guppy.jpg",
+      "crops/female_guppy/IMG_6257_2_box3_female_guppy.jpg",
+      "crops/dumbo_guppy/IMG_6257_2_box4_dumbo_guppy.jpg",
+      "crops/dumbo_guppy/IMG_6257_2_box5_dumbo_guppy.jpg",
+      "crops/zebra_danio/IMG_6257_2_box6_zebra_danio.jpg",
+      "crops/platy/IMG_6257_2_box7_platy.jpg",
+      "crops/platy/IMG_6257_2_box8_platy.jpg"
+    ]
+  },
+  "IMG_6258 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.45931603773584906,
+        "y": 0.4610176964143736,
+        "w": 0.12617924528301883,
+        "h": 0.12300884955752212,
+        "label": "platy"
+      },
+      {
+        "x": 0.40035377358490565,
+        "y": 0.3796017672108338,
+        "w": 0.18278301886792458,
+        "h": 0.0876106194690266,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.39799528301886794,
+        "y": 0.31765486455596653,
+        "w": 0.1851415094339623,
+        "h": 0.08495575221238938,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.47346698113207547,
+        "y": 0.09464601499844441,
+        "w": 0.10613207547169806,
+        "h": 0.1495575221238938,
+        "label": "platy"
+      },
+      {
+        "x": 0.65625,
+        "y": 0.414115041547117,
+        "w": 0.09316037735849059,
+        "h": 0.07876106194690263,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6258_2_box1_platy.jpg",
+      "crops/female_guppy/IMG_6258_2_box2_female_guppy.jpg",
+      "crops/female_guppy/IMG_6258_2_box3_female_guppy.jpg",
+      "crops/platy/IMG_6258_2_box4_platy.jpg",
+      "crops/female_guppy/IMG_6258_2_box5_female_guppy.jpg"
+    ]
+  },
+  "IMG_6259 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.41922169811320753,
+        "y": 0.32650442207809044,
+        "w": 0.16627358490566035,
+        "h": 0.08053097345132743,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.4074292452830189,
+        "y": 0.4043805282727807,
+        "w": 0.1733490566037736,
+        "h": 0.0646017699115044,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.7022405660377359,
+        "y": 0.4229645990692409,
+        "w": 0.0625,
+        "h": 0.08053097345132743,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.2505896226415094,
+        "y": 0.4787168114586214,
+        "w": 0.2582547169811321,
+        "h": 0.08938053097345139,
+        "label": "platy"
+      },
+      {
+        "x": 0.26120283018867924,
+        "y": 0.0796017672108338,
+        "w": 0.2865566037735849,
+        "h": 0.1247787610619469,
+        "label": "platy"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6259_2_box1_female_guppy.jpg",
+      "crops/female_guppy/IMG_6259_2_box2_female_guppy.jpg",
+      "crops/female_guppy/IMG_6259_2_box3_female_guppy.jpg",
+      "crops/platy/IMG_6259_2_box4_platy.jpg",
+      "crops/platy/IMG_6259_2_box5_platy.jpg"
+    ]
+  },
+  "IMG_6260 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.2777122641509434,
+        "y": 0.541548669865701,
+        "w": 0.2464622641509434,
+        "h": 0.1115044247787611,
+        "label": "betta"
+      },
+      {
+        "x": 0.46049528301886794,
+        "y": 0.46632743092764795,
+        "w": 0.13797169811320759,
+        "h": 0.053097345132743334,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.6196933962264151,
+        "y": 0.5043805282727807,
+        "w": 0.14740566037735847,
+        "h": 0.07610619469026547,
+        "label": "endler_guppy"
+      },
+      {
+        "x": 0.4982311320754717,
+        "y": 0.49022123623738245,
+        "w": 0.07429245283018865,
+        "h": 0.072566371681416,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6260_2_box1_betta.jpg",
+      "crops/male_guppy/IMG_6260_2_box2_male_guppy.jpg",
+      "crops/endler_guppy/IMG_6260_2_box3_endler_guppy.jpg",
+      "crops/female_guppy/IMG_6260_2_box4_female_guppy.jpg"
+    ]
+  },
+  "IMG_6261 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.6515330188679245,
+        "y": 0.5326991123435771,
+        "w": 0.1910377358490567,
+        "h": 0.052212389380530966,
+        "label": "endler_guppy"
+      },
+      {
+        "x": 0.4227594339622642,
+        "y": 0.498185838007294,
+        "w": 0.1273584905660377,
+        "h": 0.04247787610619469,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.5053066037735849,
+        "y": 0.534469023848002,
+        "w": 0.08018867924528295,
+        "h": 0.06991150442477867,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.3425707547169811,
+        "y": 0.5627876079187984,
+        "w": 0.25707547169811323,
+        "h": 0.10884955752212389,
+        "label": "betta"
+      }
+    ],
+    "crops": [
+      "crops/endler_guppy/IMG_6261_2_box1_endler_guppy.jpg",
+      "crops/male_guppy/IMG_6261_2_box2_male_guppy.jpg",
+      "crops/female_guppy/IMG_6261_2_box3_female_guppy.jpg",
+      "crops/betta/IMG_6261_2_box4_betta.jpg"
+    ]
+  },
+  "IMG_6262 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.5972877358490566,
+        "y": 0.8132300857949046,
+        "w": 0.2382075471698113,
+        "h": 0.12300884955752212,
+        "label": "betta"
+      },
+      {
+        "x": 0.7694575471698113,
+        "y": 0.7928761034940196,
+        "w": 0.12146226415094341,
+        "h": 0.06902654867256641,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.7045990566037735,
+        "y": 0.741548669865701,
+        "w": 0.09787735849056611,
+        "h": 0.05840707964601777,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.49351415094339623,
+        "y": 0.5388938026090638,
+        "w": 0.19457547169811318,
+        "h": 0.0814159292035399,
+        "label": "neon_tetra"
+      },
+      {
+        "x": 0.1267688679245283,
+        "y": 0.08845132473295769,
+        "w": 0.267688679245283,
+        "h": 0.0902654867256637,
+        "label": "platy"
+      },
+      {
+        "x": 0.21285377358490565,
+        "y": 0.0008407052639311394,
+        "w": 0.19693396226415094,
+        "h": 0.07787610619469026,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.8637971698113207,
+        "y": 0.05128318314003733,
+        "w": 0.12971698113207553,
+        "h": 0.061061946902654866,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6262_2_box1_betta.jpg",
+      "crops/female_guppy/IMG_6262_2_box2_female_guppy.jpg",
+      "crops/male_guppy/IMG_6262_2_box3_male_guppy.jpg",
+      "crops/neon_tetra/IMG_6262_2_box4_neon_tetra.jpg",
+      "crops/platy/IMG_6262_2_box5_platy.jpg",
+      "crops/dumbo_guppy/IMG_6262_2_box6_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6262_2_box7_female_guppy.jpg"
+    ]
+  },
+  "IMG_6263 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.46639150943396224,
+        "y": 0.4911061919895949,
+        "w": 0.12382075471698117,
+        "h": 0.05929203539823008,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.5406839622641509,
+        "y": 0.5034955725205683,
+        "w": 0.11556603773584906,
+        "h": 0.05044247787610623,
+        "label": "endler_guppy"
+      },
+      {
+        "x": 0.3873820754716981,
+        "y": 0.4397787583612763,
+        "w": 0.17924528301886788,
+        "h": 0.06548672566371677,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.7647405660377359,
+        "y": 0.2875663689807453,
+        "w": 0.1096698113207547,
+        "h": 0.05929203539823008,
+        "label": "neon_tetra"
+      },
+      {
+        "x": 0.24705188679245282,
+        "y": 0.4884513247329577,
+        "w": 0.18985849056603776,
+        "h": 0.11858407079646016,
+        "label": "betta"
+      },
+      {
+        "x": 0.5878537735849056,
+        "y": 0.4654424751754356,
+        "w": 0.16863207547169812,
+        "h": 0.046017699115044275,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6263_2_box1_female_guppy.jpg",
+      "crops/endler_guppy/IMG_6263_2_box2_endler_guppy.jpg",
+      "crops/male_guppy/IMG_6263_2_box3_male_guppy.jpg",
+      "crops/neon_tetra/IMG_6263_2_box4_neon_tetra.jpg",
+      "crops/betta/IMG_6263_2_box5_betta.jpg",
+      "crops/african_dwarf_frog/IMG_6263_2_box6_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6264 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.20813679245283018,
+        "y": 0.48402654597189576,
+        "w": 0.2535377358490566,
+        "h": 0.147787610619469,
+        "label": "betta"
+      },
+      {
+        "x": 0.4545990566037736,
+        "y": 0.42738937783030284,
+        "w": 0.17099056603773582,
+        "h": 0.07079646017699115,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.32016509433962265,
+        "y": 0.05128318314003733,
+        "w": 0.18396226415094336,
+        "h": 0.13893805309734514,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.29422169811320753,
+        "y": 0.43446902384800196,
+        "w": 0.17099056603773588,
+        "h": 0.07610619469026542,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.46049528301886794,
+        "y": 0.4787168114586214,
+        "w": 0.2877358490566037,
+        "h": 0.07433628318584068,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.9392688679245284,
+        "y": 0.22296459906924088,
+        "w": 0.057783018867924474,
+        "h": 0.05398230088495576,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6264_2_box1_betta.jpg",
+      "crops/male_guppy/IMG_6264_2_box2_male_guppy.jpg",
+      "crops/dumbo_guppy/IMG_6264_2_box3_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6264_2_box4_female_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6264_2_box5_african_dwarf_frog.jpg",
+      "crops/neon_tetra/IMG_6264_2_box6_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6265 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.5053066037735849,
+        "y": 0.5167699088037542,
+        "w": 0.25943396226415094,
+        "h": 0.16194690265486722,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.26002358490566035,
+        "y": 0.47517698844977185,
+        "w": 0.31839622641509435,
+        "h": 0.13097345132743365,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.1704009433962264,
+        "y": 0.6238495548214532,
+        "w": 0.34316037735849053,
+        "h": 0.1539823008849558,
+        "label": "betta"
+      },
+      {
+        "x": 0.15742924528301888,
+        "y": 0.5238495548214532,
+        "w": 0.10141509433962265,
+        "h": 0.16460176991150444,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6265_2_box1_african_dwarf_frog.jpg",
+      "crops/dumbo_guppy/IMG_6265_2_box2_dumbo_guppy.jpg",
+      "crops/betta/IMG_6265_2_box3_betta.jpg",
+      "crops/female_guppy/IMG_6265_2_box4_female_guppy.jpg"
+    ]
+  },
+  "IMG_6266 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.13266509433962265,
+        "y": 0.4804867229630462,
+        "w": 0.34787735849056606,
+        "h": 0.12743362831858407,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.26002358490566035,
+        "y": 0.550398227387825,
+        "w": 0.3360849056603774,
+        "h": 0.17964601769911503,
+        "label": "betta"
+      },
+      {
+        "x": 0.5972877358490566,
+        "y": 0.46455751942322315,
+        "w": 0.3113207547169812,
+        "h": 0.16283185840707964,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.6715801886792453,
+        "y": 0.31765486455596653,
+        "w": 0.1875,
+        "h": 0.06814159292035399,
+        "label": "golden_tetra"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6266_2_box1_dumbo_guppy.jpg",
+      "crops/betta/IMG_6266_2_box2_betta.jpg",
+      "crops/african_dwarf_frog/IMG_6266_2_box3_african_dwarf_frog.jpg",
+      "crops/golden_tetra/IMG_6266_2_box4_golden_tetra.jpg"
+    ]
+  },
+  "IMG_6267 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.26827830188679247,
+        "y": 0.3902212362373825,
+        "w": 0.48231132075471694,
+        "h": 0.1991150442477876,
+        "label": "platy"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6267_2_box1_platy.jpg"
+    ]
+  },
+  "IMG_6268 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.29068396226415094,
+        "y": 0.46986725393649753,
+        "w": 0.3466981132075472,
+        "h": 0.11769911504424779,
+        "label": "neon_tetra"
+      },
+      {
+        "x": 0.11615566037735849,
+        "y": 0.7132300857949045,
+        "w": 0.2688679245283019,
+        "h": 0.16371681415929207,
+        "label": "endler_guppy"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6268_2_box1_neon_tetra.jpg",
+      "crops/endler_guppy/IMG_6268_2_box2_endler_guppy.jpg"
+    ]
+  },
+  "IMG_6269 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.42865566037735847,
+        "y": 0.45305309464446214,
+        "w": 0.22523584905660377,
+        "h": 0.13893805309734514,
+        "label": "endler_guppy"
+      },
+      {
+        "x": 0.12205188679245282,
+        "y": 0.4857964574763205,
+        "w": 0.33608490566037735,
+        "h": 0.11769911504424779,
+        "label": "neon_tetra"
+      },
+      {
+        "x": 0.5076650943396226,
+        "y": 0.9495132716356126,
+        "w": 0.22877358490566047,
+        "h": 0.05044247787610612,
+        "label": "male_guppy"
+      }
+    ],
+    "crops": [
+      "crops/endler_guppy/IMG_6269_2_box1_endler_guppy.jpg",
+      "crops/neon_tetra/IMG_6269_2_box2_neon_tetra.jpg",
+      "crops/male_guppy/IMG_6269_2_box3_male_guppy.jpg"
+    ]
+  },
+  "IMG_6270 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.4074292452830189,
+        "y": 0.3707522096887099,
+        "w": 0.23938679245283018,
+        "h": 0.14070796460176993,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.5784198113207547,
+        "y": 0.3512831831400373,
+        "w": 0.3089622641509434,
+        "h": 0.13097345132743365,
+        "label": "endler_guppy"
+      },
+      {
+        "x": 0.7234669811320755,
+        "y": 0.3707522096887099,
+        "w": 0.2747641509433961,
+        "h": 0.19734513274336285,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.7175707547169812,
+        "y": 0.6238495548214532,
+        "w": 0.2735849056603773,
+        "h": 0.19734513274336285,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.388561320754717,
+        "y": 0.5831415902196834,
+        "w": 0.16155660377358488,
+        "h": 0.1991150442477876,
+        "label": "betta"
+      },
+      {
+        "x": 0.3626179245283019,
+        "y": 0.534469023848002,
+        "w": 0.2617924528301887,
+        "h": 0.11504424778761058,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/male_guppy/IMG_6270_2_box1_male_guppy.jpg",
+      "crops/endler_guppy/IMG_6270_2_box2_endler_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6270_2_box3_african_dwarf_frog.jpg",
+      "crops/dumbo_guppy/IMG_6270_2_box4_dumbo_guppy.jpg",
+      "crops/betta/IMG_6270_2_box5_betta.jpg",
+      "crops/female_guppy/IMG_6270_2_box6_female_guppy.jpg"
+    ]
+  },
+  "IMG_6271 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.24941037735849056,
+        "y": 0.6335840680957896,
+        "w": 0.31132075471698106,
+        "h": 0.1292035398230088,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.21757075471698112,
+        "y": 0.4742920326975595,
+        "w": 0.23820754716981135,
+        "h": 0.13097345132743365,
+        "label": "endler_guppy"
+      },
+      {
+        "x": 0.41568396226415094,
+        "y": 0.46455751942322315,
+        "w": 0.26061320754716977,
+        "h": 0.2097345132743363,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.0005896226415094339,
+        "y": 0.7247345105736657,
+        "w": 0.125,
+        "h": 0.22212389380530972,
+        "label": "betta"
+      },
+      {
+        "x": 0.0005896226415094339,
+        "y": 0.6203097318126037,
+        "w": 0.23938679245283018,
+        "h": 0.16460176991150444,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.010023584905660377,
+        "y": 0.5486283158834002,
+        "w": 0.06839622641509434,
+        "h": 0.18584070796460173,
+        "label": "male_guppy"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6271_2_box1_dumbo_guppy.jpg",
+      "crops/endler_guppy/IMG_6271_2_box2_endler_guppy.jpg",
+      "crops/african_dwarf_frog/IMG_6271_2_box3_african_dwarf_frog.jpg",
+      "crops/betta/IMG_6271_2_box4_betta.jpg",
+      "crops/female_guppy/IMG_6271_2_box5_female_guppy.jpg",
+      "crops/male_guppy/IMG_6271_2_box6_male_guppy.jpg"
+    ]
+  },
+  "IMG_6272 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.22464622641509435,
+        "y": 0.5309292008391524,
+        "w": 0.16509433962264147,
+        "h": 0.26991150442477874,
+        "label": "platy"
+      },
+      {
+        "x": 0.5395047169811321,
+        "y": 0.22207964331702848,
+        "w": 0.2535377358490566,
+        "h": 0.1274336283185841,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6272_2_box1_platy.jpg",
+      "crops/female_guppy/IMG_6272_2_box2_female_guppy.jpg"
+    ]
+  },
+  "IMG_6273 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.6998820754716981,
+        "y": 0.19818583800729397,
+        "w": 0.07900943396226412,
+        "h": 0.2522123893805309,
+        "label": "zebra_danio"
+      },
+      {
+        "x": 0.6692216981132075,
+        "y": 0.46721238667986037,
+        "w": 0.07665094339622647,
+        "h": 0.1787610619469026,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.3767688679245283,
+        "y": 0.7486283158834002,
+        "w": 0.23820754716981135,
+        "h": 0.09911504424778761,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/zebra_danio/IMG_6273_2_box1_zebra_danio.jpg",
+      "crops/dumbo_guppy/IMG_6273_2_box2_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6273_2_box3_female_guppy.jpg"
+    ]
+  },
+  "IMG_6274 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.30247641509433965,
+        "y": 0.7309292008391524,
+        "w": 0.142688679245283,
+        "h": 0.20619469026548676,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.5819575471698113,
+        "y": 0.21588495305154176,
+        "w": 0.24764150943396224,
+        "h": 0.2424778761061947,
+        "label": "platy"
+      },
+      {
+        "x": 0.4251179245283019,
+        "y": 0.42384955482145326,
+        "w": 0.08844339622641506,
+        "h": 0.18495575221238936,
+        "label": "zebra_danio"
+      },
+      {
+        "x": 0.4805424528301887,
+        "y": 0.5176548645559665,
+        "w": 0.22759433962264153,
+        "h": 0.16725663716814154,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.3130896226415094,
+        "y": 0.34154866986570104,
+        "w": 0.2110849056603774,
+        "h": 0.1283185840707965,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6274_2_box1_female_guppy.jpg",
+      "crops/platy/IMG_6274_2_box2_platy.jpg",
+      "crops/zebra_danio/IMG_6274_2_box3_zebra_danio.jpg",
+      "crops/african_dwarf_frog/IMG_6274_2_box4_african_dwarf_frog.jpg",
+      "crops/dumbo_guppy/IMG_6274_2_box5_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6275 2.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.30365566037735847,
+        "y": 0.09376105924623203,
+        "w": 0.3985849056603774,
+        "h": 0.08849557522123892,
+        "label": "platy"
+      },
+      {
+        "x": 0.7234669811320755,
+        "y": 0.5061504397772055,
+        "w": 0.20518867924528295,
+        "h": 0.16902654867256628,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.1409198113207547,
+        "y": 0.25482300614888687,
+        "w": 0.1992924528301887,
+        "h": 0.16371681415929207,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.388561320754717,
+        "y": 0.6813716787152586,
+        "w": 0.12028301886792453,
+        "h": 0.1654867256637168,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.5005896226415094,
+        "y": 0.7167699088037541,
+        "w": 0.18278301886792458,
+        "h": 0.08849557522123896,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.3956367924528302,
+        "y": 0.7902212362373825,
+        "w": 0.10495283018867924,
+        "h": 0.17522123893805308,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6275_2_box1_platy.jpg",
+      "crops/african_dwarf_frog/IMG_6275_2_box2_african_dwarf_frog.jpg",
+      "crops/dumbo_guppy/IMG_6275_2_box3_dumbo_guppy.jpg",
+      "crops/female_guppy/IMG_6275_2_box4_female_guppy.jpg",
+      "crops/male_guppy/IMG_6275_2_box5_male_guppy.jpg",
+      "crops/female_guppy/IMG_6275_2_box6_female_guppy.jpg"
+    ]
+  },
+  "IMG_6276 2.jpeg": {
+    "status": "no_fish",
+    "boxes": [],
+    "crops": []
+  },
+  "IMG_6304.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3897405660377358,
+        "y": 0.39287610349401964,
+        "w": 0.25707547169811323,
+        "h": 0.17522123893805314,
+        "label": "betta"
+      },
+      {
+        "x": 0.6939858490566038,
+        "y": 0.028274333582515212,
+        "w": 0.18985849056603776,
+        "h": 0.09557522123893805,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6304_box1_betta.jpg",
+      "crops/neon_tetra/IMG_6304_box2_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6305.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3944575471698113,
+        "y": 0.0008407052639311394,
+        "w": 0.2346698113207547,
+        "h": 0.06991150442477877,
+        "label": "neon_tetra"
+      },
+      {
+        "x": 0.40625,
+        "y": 0.5149999972993293,
+        "w": 0.3360849056603774,
+        "h": 0.1026548672566372,
+        "label": "betta"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6305_box1_neon_tetra.jpg",
+      "crops/betta/IMG_6305_box2_betta.jpg"
+    ]
+  },
+  "IMG_6306.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.35082547169811323,
+        "y": 0.5123451300426922,
+        "w": 0.3066037735849056,
+        "h": 0.09115044247787607,
+        "label": "betta"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6306_box1_betta.jpg"
+    ]
+  },
+  "IMG_6307.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.27299528301886794,
+        "y": 0.4689822981842851,
+        "w": 0.49174528301886794,
+        "h": 0.20088495575221238,
+        "label": "betta"
+      },
+      {
+        "x": 0.5536556603773585,
+        "y": 0.14685840437897538,
+        "w": 0.4457547169811321,
+        "h": 0.16194690265486725,
+        "label": "zebra_danio"
+      }
+    ],
+    "crops": [
+      "crops/betta/IMG_6307_box1_betta.jpg",
+      "crops/zebra_danio/IMG_6307_box2_zebra_danio.jpg"
+    ]
+  },
+  "IMG_6308.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.5218160377358491,
+        "y": 0.19199114774180726,
+        "w": 0.12971698113207542,
+        "h": 0.10973451327433625,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.7859669811320755,
+        "y": 0.46809734243207274,
+        "w": 0.20872641509433953,
+        "h": 0.10530973451327436,
+        "label": "zebra_danio"
+      },
+      {
+        "x": 0.5135613207547169,
+        "y": 0.6008407052639312,
+        "w": 0.277122641509434,
+        "h": 0.1353982300884955,
+        "label": "betta"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6308_box1_dumbo_guppy.jpg",
+      "crops/zebra_danio/IMG_6308_box2_zebra_danio.jpg",
+      "crops/betta/IMG_6308_box3_betta.jpg"
+    ]
+  },
+  "IMG_6309.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.423938679245283,
+        "y": 0.48402654597189576,
+        "w": 0.28419811320754723,
+        "h": 0.11150442477876099,
+        "label": "zebra_danio"
+      },
+      {
+        "x": 0.28125,
+        "y": 0.0034955725205683074,
+        "w": 0.18985849056603776,
+        "h": 0.08053097345132743,
+        "label": "male_guppy"
+      },
+      {
+        "x": 0.14327830188679244,
+        "y": 0.46632743092764795,
+        "w": 0.055424528301886794,
+        "h": 0.09734513274336287,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/zebra_danio/IMG_6309_box1_zebra_danio.jpg",
+      "crops/male_guppy/IMG_6309_box2_male_guppy.jpg",
+      "crops/neon_tetra/IMG_6309_box3_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6310.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.6727594339622641,
+        "y": 0.46809734243207274,
+        "w": 0.11910377358490565,
+        "h": 0.09026548672566376,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.44634433962264153,
+        "y": 0.582256634467471,
+        "w": 0.2700471698113207,
+        "h": 0.11061946902654862,
+        "label": "zebra_danio"
+      }
+    ],
+    "crops": [
+      "crops/dumbo_guppy/IMG_6310_box1_dumbo_guppy.jpg",
+      "crops/zebra_danio/IMG_6310_box2_zebra_danio.jpg"
+    ]
+  },
+  "IMG_6311.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.4074292452830189,
+        "y": 0.4503982273878249,
+        "w": 0.15683962264150947,
+        "h": 0.11061946902654868,
+        "label": "zebra_danio"
+      },
+      {
+        "x": 0.6102594339622641,
+        "y": 0.4043805282727807,
+        "w": 0.12971698113207553,
+        "h": 0.10619469026548667,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.7435141509433962,
+        "y": 0.4229645990692409,
+        "w": 0.0625,
+        "h": 0.09734513274336287,
+        "label": "dumbo_guppy"
+      },
+      {
+        "x": 0.2529481132075472,
+        "y": 0.49553097075065683,
+        "w": 0.14504716981132076,
+        "h": 0.07610619469026542,
+        "label": "golden_tetra"
+      }
+    ],
+    "crops": [
+      "crops/zebra_danio/IMG_6311_box1_zebra_danio.jpg",
+      "crops/female_guppy/IMG_6311_box2_female_guppy.jpg",
+      "crops/dumbo_guppy/IMG_6311_box3_dumbo_guppy.jpg",
+      "crops/golden_tetra/IMG_6311_box4_golden_tetra.jpg"
+    ]
+  },
+  "IMG_6312.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3130896226415094,
+        "y": 0.41676990880375414,
+        "w": 0.169811320754717,
+        "h": 0.10176991150442477,
+        "label": "golden_tetra"
+      },
+      {
+        "x": 0.6951650943396226,
+        "y": 0.40172566101614354,
+        "w": 0.12028301886792458,
+        "h": 0.1371681415929203,
+        "label": "female_guppy"
+      },
+      {
+        "x": 0.3767688679245283,
+        "y": 0.6282743335825152,
+        "w": 0.22523584905660382,
+        "h": 0.13716814159292035,
+        "label": "betta"
+      },
+      {
+        "x": 0.7612028301886793,
+        "y": 0.5114601742904799,
+        "w": 0.12264150943396224,
+        "h": 0.11769911504424779,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/golden_tetra/IMG_6312_box1_golden_tetra.jpg",
+      "crops/female_guppy/IMG_6312_box2_female_guppy.jpg",
+      "crops/betta/IMG_6312_box3_betta.jpg",
+      "crops/dumbo_guppy/IMG_6312_box4_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6313.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.4699292452830189,
+        "y": 0.4760619442019842,
+        "w": 0.3490566037735849,
+        "h": 0.13451327433628324,
+        "label": "zebra_danio"
+      }
+    ],
+    "crops": [
+      "crops/zebra_danio/IMG_6313_box1_zebra_danio.jpg"
+    ]
+  },
+  "IMG_6314.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.2930424528301887,
+        "y": 0.298185838007294,
+        "w": 0.5070754716981132,
+        "h": 0.4858407079646017,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.8024764150943396,
+        "y": 0.45924778490994883,
+        "w": 0.19339622641509435,
+        "h": 0.13539823008849555,
+        "label": "platy"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6314_box1_african_dwarf_frog.jpg",
+      "crops/platy/IMG_6314_box2_platy.jpg"
+    ]
+  },
+  "IMG_6315.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.0972877358490566,
+        "y": 0.5123451300426922,
+        "w": 0.32193396226415094,
+        "h": 0.12566371681415922,
+        "label": "endler_guppy"
+      },
+      {
+        "x": 0.5807783018867925,
+        "y": 0.40349557252056834,
+        "w": 0.2936320754716981,
+        "h": 0.10707964601769904,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/endler_guppy/IMG_6315_box1_endler_guppy.jpg",
+      "crops/female_guppy/IMG_6315_box2_female_guppy.jpg"
+    ]
+  },
+  "IMG_6316.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.3319575471698113,
+        "y": 0.4503982273878249,
+        "w": 0.2582547169811321,
+        "h": 0.14778761061946905,
+        "label": "female_guppy"
+      }
+    ],
+    "crops": [
+      "crops/female_guppy/IMG_6316_box1_female_guppy.jpg"
+    ]
+  },
+  "IMG_6317.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.20931603773584906,
+        "y": 0.41853982030817893,
+        "w": 0.3325471698113207,
+        "h": 0.12477876106194685,
+        "label": "neon_tetra"
+      },
+      {
+        "x": 0.7270047169811321,
+        "y": 0.008805307033842644,
+        "w": 0.14150943396226412,
+        "h": 0.13185840707964602,
+        "label": "platy"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6317_box1_neon_tetra.jpg",
+      "crops/platy/IMG_6317_box2_platy.jpg"
+    ]
+  },
+  "IMG_6318.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.24587264150943397,
+        "y": 0.38225663446747093,
+        "w": 0.3549528301886792,
+        "h": 0.1654867256637168,
+        "label": "neon_tetra"
+      }
+    ],
+    "crops": [
+      "crops/neon_tetra/IMG_6318_box1_neon_tetra.jpg"
+    ]
+  },
+  "IMG_6319.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.35318396226415094,
+        "y": 0.3698672539364975,
+        "w": 0.5943396226415094,
+        "h": 0.3398230088495576,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.07252358490566038,
+        "y": 0.23181415659136476,
+        "w": 0.3679245283018868,
+        "h": 0.30265486725663726,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6319_box1_african_dwarf_frog.jpg",
+      "crops/african_dwarf_frog/IMG_6319_box2_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6320.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.07252358490566038,
+        "y": 0.22561946632587804,
+        "w": 0.34905660377358494,
+        "h": 0.2973451327433628,
+        "label": "african_dwarf_frog"
+      },
+      {
+        "x": 0.3956367924528302,
+        "y": 0.37783185570640904,
+        "w": 0.5400943396226414,
+        "h": 0.33097345132743355,
+        "label": "african_dwarf_frog"
+      }
+    ],
+    "crops": [
+      "crops/african_dwarf_frog/IMG_6320_box1_african_dwarf_frog.jpg",
+      "crops/african_dwarf_frog/IMG_6320_box2_african_dwarf_frog.jpg"
+    ]
+  },
+  "IMG_6321.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.35672169811320753,
+        "y": 0.3548230061488869,
+        "w": 0.285377358490566,
+        "h": 0.22212389380530978,
+        "label": "platy"
+      },
+      {
+        "x": 0.43101415094339623,
+        "y": 0.05570796190109928,
+        "w": 0.26061320754716977,
+        "h": 0.13982300884955753,
+        "label": "dumbo_guppy"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6321_box1_platy.jpg",
+      "crops/dumbo_guppy/IMG_6321_box2_dumbo_guppy.jpg"
+    ]
+  },
+  "IMG_6322.jpeg": {
+    "status": "reviewed",
+    "boxes": [
+      {
+        "x": 0.1715801886792453,
+        "y": 0.46013274066216125,
+        "w": 0.3985849056603773,
+        "h": 0.22389380530973446,
+        "label": "platy"
+      }
+    ],
+    "crops": [
+      "crops/platy/IMG_6322_box1_platy.jpg"
+    ]
+  }
+}

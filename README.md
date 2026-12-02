@@ -11,11 +11,9 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Original photos stay on your machine (not in git). Link them once:
-
-```bash
-ln -sfn "$HOME/Desktop/nov-30" data/raw
-```
+- `data/raw/` — original aquarium photos  
+- `crops/<label>/` — labeled single-subject crops  
+- `annotations.json` — box coordinates and labels from the tool
 
 ## Run
 
