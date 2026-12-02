@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fish Crop & Label</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="toolbar">
+      <div class="brand">Fish Crop &amp; Label</div>
+      <div class="progress" id="progress">0 / 0 reviewed</div>
+      <div class="nav">
+        <button type="button" id="btn-prev" title="Previous (P)">← Prev</button>
+        <span id="image-counter">—</span>
+        <button type="button" id="btn-next" title="Next (N)">Next →</button>
+      </div>
+      <label class="filter">
+        <input type="checkbox" id="unreviewed-only" />
+        Unreviewed only
+      </label>
+      <select id="jump-select" title="Jump to image"></select>
+    </header>
+
+    <main class="workspace">
+      <section class="canvas-wrap">
+        <canvas id="canvas"></canvas>
+        <div class="hint" id="hint">Drag to draw a box around a critter</div>
+      </section>
+
+      <aside class="sidebar">
+        <div class="panel">
+          <h2>Current image</h2>
+          <p class="filename" id="filename">—</p>
+          <p class="status-badge" id="status-badge">unreviewed</p>
+        </div>
+
+        <div class="panel">
+          <h2>Label <span class="muted">(selected box)</span></h2>
+          <div class="labels" id="labels">
+            {% for label in labels %}
+            <button
+              type="button"
+              class="label-btn"
+              data-slug="{{ label.slug }}"
+              data-key="{{ label.key }}"
+              title="Shortcut: {{ label.key }}"
+            >
+              <kbd>{{ label.key }}</kbd>
+              {{ label.name }}
+            </button>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>Boxes on this image</h2>
+          <ul class="box-list" id="box-list"></ul>
+          <p class="muted empty-boxes" id="empty-boxes">No boxes yet</p>
+        </div>
+
+        <div class="panel actions">
+          <button type="button" class="primary" id="btn-save" title="Save (S)">Save crops</button>
+          <button type="button" id="btn-no-fish" title="Mark no fish (X)">No fish</button>
+          <button type="button" id="btn-delete-box" title="Delete selected (Backspace)">Delete box</button>
+          <button type="button" id="btn-undo" title="Undo last box (U)">Undo last</button>
+          <button type="button" id="btn-clear">Clear all</button>
+          <button type="button" id="btn-skip" title="Skip without saving">Skip →</button>
+        </div>
+
+        <div class="panel shortcuts">
+          <h2>Shortcuts</h2>
+          <ul>
+            <li><kbd>drag</kbd> draw box</li>
+            <li><kbd>click</kbd> select box</li>
+            <li><kbd>1–9 0 z x</kbd> set label</li>
+            <li><kbd>S</kbd> save · <kbd>N</kbd> next · <kbd>P</kbd> prev</li>
+            <li><kbd>⌫</kbd> delete · <kbd>U</kbd> undo</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <div class="toast" id="toast" hidden></div>
+  </div>
+
+  <script>
+    window.LABELS = {{ labels | tojson }};
+  </script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
