@@ -11,6 +11,7 @@ __pycache__/
 .vscode/
 
 # Local photo library (symlink to Desktop/nov-30 — keep originals off GitHub)
+data/raw
 data/raw/
 
 # Generated labeled crops (recreated by the labeling tool)

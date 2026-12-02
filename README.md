@@ -11,7 +11,11 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Original photos are linked from `data/raw` → `~/Desktop/nov-30` (left untouched).
+Original photos stay on your machine (not in git). Link them once:
+
+```bash
+ln -sfn "$HOME/Desktop/nov-30" data/raw
+```
 
 ## Run
 
